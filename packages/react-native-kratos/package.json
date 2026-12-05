@@ -1,6 +1,11 @@
 {
   "name": "@atls/react-native-kratos",
   "version": "1.0.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/react-native.git",
+    "directory": "packages/react-native-kratos"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
